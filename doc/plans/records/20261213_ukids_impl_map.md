@@ -1,7 +1,7 @@
 ---
 title: 小小优趣自动截图仓库实现梳理
 summary: 调研仓库实现链路并绘制 Excalidraw 架构图
-status: Idea
+status: Done
 class:
 type: research
 language: zh
@@ -28,3 +28,5 @@ mr:
 ## Steps
 
 ## Result
+
+研究报告与 Excalidraw 链路图已写入 `doc/research/202612131333_小小优趣仓库实现梳理.md` 及同名附件目录（2026-12-13）。
